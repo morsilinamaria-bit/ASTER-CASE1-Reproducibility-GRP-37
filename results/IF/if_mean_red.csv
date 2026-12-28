@@ -1,0 +1,4 @@
+ ;Label;Area;Mean;Min;Max
+1;IF_NEG_01.tif (red);1482752;1.578;0;6
+2;IF_POS_01.tif (red);1482752;64.045;0;255
+3;IF_TRT_01.tif (red);1482752;28.813;0;115

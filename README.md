@@ -1,6 +1,6 @@
 # ASTER — CASE 1 : deux laboratoires, une étude, des résultats divergents
 
-Groupe 37. Rapport scientifique de l’expertise indépendante. Les images sont des **simulations pédagogiques**.
+**Groupe 37.** Rapport scientifique de l’expertise indépendante. Les images sont des **simulations pédagogiques**.
 
 ## 1. Objectif
 
@@ -22,30 +22,35 @@ Vérifier, à partir des mêmes images, les affirmations de [Northbridge](NORTHB
 | `images/` | 14 images TIFF (9 IHC, 3 IF, 2 viabilité) |
 | `measurements_raw.csv` | Export brut des deux laboratoires, non modifié |
 | `fiji_results.csv` | Nos 16 mesures |
-| `analysis_starter.ipynb` | Analyse exécutée |
-| `results/fiji_exports/` | Exports Fiji |
-| `results/evidence/` | Captures et canaux |
+| `analysis_ASTER_final_corrige.ipynb` | Notebook d’analyse exécuté |
+| `results/IHC - /fiji-exports/` | Exports Fiji IHC |
+| `results/IHC - /screenshots/` | Captures d’écran IHC |
+| `results/IF/` | Images des canaux rouges et mesures IF |
+| `results/viability/` | Captures et résultats du comptage vivant/mort |
 | `results/*.csv`, `results/figures/` | Tableaux et graphiques |
 
-Pour reproduire l’analyse : installer `pandas`, `matplotlib` et Jupyter, puis exécuter le notebook depuis la racine.
+Pour reproduire l’analyse : installer `pandas`, `matplotlib` et Jupyter, puis exécuter `analysis_ASTER_final_corrige.ipynb` depuis la racine du dépôt.
 
 ## 4. Méthodes
 
 Logiciel : Fiji (ImageJ 1.54p). Les mesures portent sur l’image entière.
 
 ### IHC
+
 Déconvolution « H DAB », composante `Colour_2` (DAB), seuil **0–75** identique pour les neuf champs (1448 × 1024 pixels). Mesure : `dab_area_pct = 100 × aire positive / aire totale`.
 
 Test de sensibilité sur IHC_POS_01 : **41,469 %** à 0–75 contre **55,551 %** à 0–150, soit 14,08 points de plus. Le seuil change donc fortement le résultat. Le seuil 0–75 a été retenu sur contrôle visuel, pour limiter la détection du stroma faiblement coloré.
 
-[Exports](results/fiji_exports/IHC/) · [Captures](results/evidence/IHC/)
+[Exports Fiji IHC](<results/IHC - /fiji-exports/>) · [Captures IHC](<results/IHC - /screenshots/>)
 
 ### Immunofluorescence
+
 Séparation des canaux, moyenne brute du canal rouge, sans seuil. IF_POS_01 contient 242 pixels saturés (255).
 
-[Exports](results/fiji_exports/IF/) · [Canaux rouges](results/evidence/IF/)
+[Images des canaux rouges et mesures IF](results/IF/)
 
 ### Comptage vivant/mort
+
 Vert : vivantes ; rouge : mortes. Seuil 80–255, taille 200 px² à l’infini, circularité 0–1, bords exclus, sans Watershed.
 
 | Taille minimale | Avant : vivantes / mortes | Après : vivantes / mortes |
@@ -55,7 +60,7 @@ Vert : vivantes ; rouge : mortes. Seuil 80–255, taille 200 px² à l’infini,
 
 Nous retenons 200 px² : les objets écartés à 1000 px² ressemblent à de petites cellules. Ce jugement visuel reste discutable.
 
-[Exports](results/fiji_exports/viability/) · [Captures](results/evidence/viability/)
+[Résultats du comptage](<results/viability/viability results/>) · [Captures de comptage](results/viability/screenshots/)
 
 ## 5. FAIR et qualité des données
 

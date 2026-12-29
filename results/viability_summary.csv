@@ -1,7 +1,7 @@
 lab,condition,live_count,dead_count,total_count,viability_pct,params
-Independent,After,28,27,,,"200 px², sans Watershed"
-Independent,Before,52,5,,,"200 px², sans Watershed"
-Northbridge,After,28,27,,,"200 px², sans Watershed"
-Northbridge,Before,52,5,,,"200 px², sans Watershed"
-Westhaven,After,24,22,,,"1000 px², sans Watershed"
-Westhaven,Before,52,1,,,"1000 px², sans Watershed"
+Independent,After,28,27,55,50.91,"200 px², sans Watershed"
+Independent,Before,52,5,57,91.23,"200 px², sans Watershed"
+Northbridge,After,28,27,55,50.91,"200 px², sans Watershed"
+Northbridge,Before,52,5,57,91.23,"200 px², sans Watershed"
+Westhaven,After,24,22,46,52.17,"1000 px², sans Watershed"
+Westhaven,Before,52,1,53,98.11,"1000 px², sans Watershed"

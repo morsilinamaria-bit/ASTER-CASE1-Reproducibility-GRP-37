@@ -1,1 +1,9 @@
-# À compléter avant le premier commit.
+## Checklist avant le premier commit (`ASTER-CASE1-Reproducibility-GRP-37`)
+
+* **Sources intactes** : `measurements_raw.csv` (34 lignes) conservé en lecture seule ; `fiji_results.csv` renseigné avec les 16 mesures indépendantes (`Independent`) sans imputation.
+* **Livrables `results/`** : `measurements_clean.csv` (30 lignes), `comparison_all.csv` (46 lignes), `ihc_summary.csv`, `viability_summary.csv`.
+* **Figures `results/figures/`** : `ihc_comparison.png` et `viability_comparison.png` (noms exacts, axes/unités, effectifs visibles, pas de doublons).
+* **Notebook** : `analysis_starter.ipynb` exécuté dans l'ordre avec sorties visibles et chemins relatifs uniquement.
+* **Hygiène & confidentialité** : `INTERNAL_NOTE.txt` exclu via `.gitignore` ; aucun chemin local (`C:\`, `/content/`) ni URL résiduelle.
+* **Métrologie & IA** : mention explicite de la non-équivalence IF (intensité brute vs binarisation/canal), des limites d'échantillon et de l'assistance de **Claude** (25/12/2026).
+* **Métadonnées dépôt** : licence, versions logicielles (Python, `pandas`, `numpy`, `matplotlib`, Fiji/ImageJ `1.54p`) et visibilité du dépôt vérifiées.

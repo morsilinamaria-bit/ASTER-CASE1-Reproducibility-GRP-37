@@ -1,0 +1,10 @@
+lab,condition,mean,std,min,max,count,rel_change_pos_to_trt_pct,method_note
+Independent,Negative,0.0,0.0,0.0,0.0,3,,"H-DAB, Colour_2 (seuil uniforme)"
+Independent,Positive,40.60466666666667,1.577414445646209,38.784,41.561,3,,"H-DAB, Colour_2 (seuil uniforme)"
+Independent,Treated,9.567333333333332,1.804509998125068,8.523,11.651,3,-76.4378478664193,"H-DAB, Colour_2 (seuil uniforme)"
+Northbridge,Negative,0.0,0.0,0.0,0.0,2,,"H-DAB 0–75 (1 doublon, 1 NaN exclus)"
+Northbridge,Positive,40.81516666666666,1.566827694206778,39.0077,41.7878,3,,H-DAB 0–75
+Northbridge,Treated,9.770633333333334,1.827555058906115,8.7093,11.8809,3,-76.06126807436777,H-DAB 0–75
+Westhaven,Negative,0.0012,0.002078460969082653,0.0,0.0036,3,,H-DAB 0–150 (1 doublon exclu)
+Westhaven,Positive,55.5091,1.094566037295152,54.3336,56.499,3,,H-DAB 0–150
+Westhaven,Treated,28.79905,2.777868989891352,26.8348,30.7633,2,-48.11832654465664,"H-DAB 0–150 (140,0 % exclu)"
